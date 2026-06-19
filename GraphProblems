@@ -18,7 +18,7 @@ Hard Problems:
 The Core Idea: Tracking groups, merging networks, or checking if two items belong to the same set efficiently. [1, 2]
 Medium Problems:
   Number of Provinces (Counting isolated clusters).
-  Redundant Connection (Finding the edge that creates a cycle). [1]
+  Redundant Connection (Finding the edge that creates a cycle). [1] https://www.youtube.com/watch?v=ctMC5TPuVnM
 Hard Problems:
   Remove Max Number of Edges to Keep Graph Fully Traversable (Dual-pointer Union-Find).
   Swim in Rising Water (Combining binary search/Dijkstra with Union-Find). [1]  https://www.youtube.com/watch?v=Wq1NibUMrNU
