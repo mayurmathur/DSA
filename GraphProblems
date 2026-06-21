@@ -1,3 +1,30 @@
+├── Count groups?
+│      -> Connected Components
+│
+├── Undirected cycle?
+│      -> Parent
+│
+├── Directed cycle?
+│      -> Recursion stack
+│
+├── Ordering/dependencies?
+│      -> Topological Sort
+│
+├── DAG validation?
+│      -> Kahn's Algorithm
+│
+├── Shortest path unweighted?
+│      -> BFS
+│
+├── Shortest path weighted?
+│      -> Dijkstra
+│
+└── Dynamic connectivity?
+       -> Union Find
+
+
+
+
 1. Cycle Detection & Orderings (Topological Sort)
 This is exactly what you just practiced with Kahn's Algorithm and DFS state tracking.
 The Core Idea: Finding dependencies or checking if a valid ordering is possible. [1, 2]
@@ -56,7 +83,7 @@ Algorithms:
         return parent[node] = find(parent[node]);
     }
 
-->
+-> 
 
 
 
