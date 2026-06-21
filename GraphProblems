@@ -32,3 +32,31 @@ Hard Problems:
 
 
 
+
+Algorithms:
+-> Union Find
+   void union (int node1, int node2){
+        if(rank[node1] == rank[node2])
+        {
+            rank[node1] = rank[node1]+1;
+            parent[node2] = find(node1);
+        }
+        else if(rank[node1] > rank[node2])
+        {
+            parent[node2] = node1;
+        }
+        else if(rank[node1] < rank[node2])
+        {
+            parent[node1] = node2;
+        }
+    }
+
+    int find(int node){
+        if(parent[node] == node) return node; 
+        return parent[node] = find(parent[node]);
+    }
+
+->
+
+
+
