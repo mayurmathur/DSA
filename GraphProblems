@@ -84,6 +84,6 @@ Algorithms:
     }
 
 -> 
-
+Core Graph Patterns Cheat SheetPatternHigh-Level ApproachWhen / Why to Choose (Intuition)1. Cycle Detection & OrderingsKahn’s Algorithm (BFS) via tracking in-degrees, or DFS State Tracking using a tri-color (0=unvisited, 1=visiting, 2=visited) array. [1, 2]Choose when elements have strict prerequisites or hierarchical dependencies, or when you need to validate that a system contains no deadlocks/circular dependencies. [1, 2]2. Shortest PathQueue-based BFS for unweighted grids/graphs [1, 2]; PriorityQueue (Min-Heap) Dijkstra for weighted edges where you greedily extract the lowest cost frontier. [1, 2, 3, 4, 5]Choose BFS if every step costs exactly 1. Choose Dijkstra if steps have variable, non-negative costs and you need the absolute minimum global path. [1, 2, 3, 4, 5]3. Connected ComponentsUnion-Find (Disjoint Set Union) optimization using Path Compression and Union by Rank/Size. [1, 2, 3, 4]Choose when the problem asks you to dynamically group, merge, or count partitions, or check if two distinct elements belong to the same network without traversing paths. [1, 2]4. Grid as a GraphImplicit Neighbors Exploration using coordinate offsets (e.g., dx, dy) combined with boundary validation and in-place tracking (or a visited matrix). [1, 2, 3, 4]Choose when the input is a 2D array/matrix map rather than explicit nodes and edge lists, and you need to flood-fill blocks or navigate spatial paths. [1, 2, 3, 4]
 
 
